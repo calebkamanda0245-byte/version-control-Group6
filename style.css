@@ -1,0 +1,79 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    place-items: center;
+    font-family: Arial, sans-serif;
+    background: #eef3f8;
+    color: #1f2933;
+}
+
+.timer-card {
+    width: min(320px, calc(100% - 32px));
+    padding: 28px;
+    text-align: center;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(31, 41, 51, 0.12);
+}
+
+.timer-card h1 {
+    margin: 0 0 16px;
+    font-size: 22px;
+}
+
+.time-display {
+    margin-bottom: 18px;
+    font-size: 64px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+}
+
+.minutes-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.minutes-label input {
+    width: 72px;
+    padding: 8px;
+    border: 1px solid #b8c2cc;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.controls button {
+    padding: 9px 14px;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #2563eb;
+    color: white;
+}
+
+.controls button:nth-child(2) {
+    background: #64748b;
+}
+
+.controls button:nth-child(3) {
+    background: #e5e7eb;
+    color: #1f2933;
+}
+
+.controls button:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+}
